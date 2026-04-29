@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Process | Underrepresented Innovators</title>
+    <meta name="description" content="Our process for building this website: how we collected feedback, what we found, what we changed, and how the team worked together.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="css/bootstrap-grid.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/project.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="wrap">
+        <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true"></span>
+            Underrepresented Innovators
+        </a>
+        <nav class="nav" aria-label="Primary">
+            <a class="nav-link" href="index.html">Innovator</a>
+            <a class="nav-link" href="team.html">Team</a>
+            <a class="nav-link active" href="process.html">Process</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="wrap">
+            <div class="row">
+                <div class="col-12 col-lg-9 fade-up d1">
+                    <span class="eyebrow">Process</span>
+                    <h1>How we built it, what people said, and what we changed.</h1>
+                    <p class="lede">This page documents our research process, the feedback we collected on the first version of the site, the visualizations we built from that feedback, the presentation we gave, and a reflection on how the team actually worked together.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="content">
+
+        <nav class="toc" aria-label="On this page">
+            <h4>On this page</h4>
+            <ol>
+                <li><a href="#feedback-instrument">Feedback instrument</a></li>
+                <li><a href="#feedback-summary">Feedback summary</a></li>
+                <li><a href="#visualizations">Visualizations</a></li>
+                <li><a href="#revisions">What we changed</a></li>
+                <li><a href="#presentation">Presentation</a></li>
+                <li><a href="#how-we-worked">How we worked together</a></li>
+            </ol>
+        </nav>
+
+        <!-- ============================================================
+             1. FEEDBACK INSTRUMENT
+             ============================================================ -->
+        <section id="feedback-instrument">
+            <div class="section-head">
+                <span class="eyebrow">01 &middot; Feedback Instrument</span>
+                <h2>How we collected feedback</h2>
+            </div>
+            <p>We gathered feedback through two parallel methods to balance breadth and depth: a written survey for reach, and moderated interviews for nuance. The survey gave us a wider sample of reactions, and the interviews surfaced the kind of detail you can't get from a multiple-choice question.</p>
+
+            <div class="method-grid">
+                <div class="method">
+                    <div class="num">Method 1</div>
+                    <h3>Written survey</h3>
+                    <p>A Google Form distributed through Indiana University Discord servers, group chats (iMessage and GroupMe), and social media (Instagram and Snapchat). The instrument asked participants to rate the site overall, identify where they would click for two specific tasks, give demographic info, and answer three open-ended questions about what worked, what didn't, and how we could improve.</p>
+                    <p class="method-n"><strong>N = 28 complete responses.</strong></p>
+                </div>
+
+                <div class="method">
+                    <div class="num">Method 2</div>
+                    <h3>Moderated interviews</h3>
+                    <p>Each team member ran a moderated think-aloud usability interview with one participant. Interviewees walked through the site while narrating, paused on anything confusing, and answered a small set of follow-up questions about navigation, content depth, and overall impression.</p>
+                    <p class="method-n"><strong>N = 3 full interview transcripts.</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             2. FEEDBACK SUMMARY
+             ============================================================ -->
+        <section id="feedback-summary">
+            <div class="section-head">
+                <span class="eyebrow">02 &middot; Feedback Summary</span>
+                <h2>What people told us</h2>
+            </div>
+            <p>The overall rating across all 28 survey respondents was <strong>3.71 out of 5</strong>. People liked the basic structure and the choice of innovator, but the same five concerns showed up across both methods: the visual design felt "bare bones," the mobile experience was broken, content depth on the Innovator page was too thin, the site opened on the wrong subject (Team rather than Innovator), and our Process page was still placeholder.</p>
+
+            <p>The information-architecture issue (our site opening on the Team page rather than the Innovator page) was raised by fewer respondents in the survey but came up forcefully in two of three interviews. As one interviewee put it, "are we talking about you guys, or are we talking about Joy?"</p>
+        </section>
+
+        <!-- ============================================================
+             3. VISUALIZATIONS
+             ============================================================ -->
+        <section id="visualizations">
+            <div class="section-head">
+                <span class="eyebrow">03 &middot; Visualizations</span>
+                <h2>Three cuts of the data</h2>
+            </div>
+            <p>We built three visualizations from the feedback data. Each one is meant to surface a pattern that wouldn't be obvious from looking at the responses one at a time.</p>
+
+            <div class="chart">
+                <img src="images/charts/themes-by-source.png" alt="Stacked horizontal bar chart titled 'Feedback themes by source.' Visual polish/design has 9 mentions (6 survey, 3 interview), Content depth has 7 (4 survey, 3 interview), Mobile optimization has 7 (6 survey, 1 interview), Process page placeholder has 6 (4 survey, 2 interview), Information architecture has 5 (3 survey, 2 interview), Link/nav behavior has 4 (1 survey, 3 interview).">
+                <p class="caption"><strong>Viz 1.</strong> Theme mentions across both methods. Visual polish was the single most-cited concern. Link and nav behavior was raised more often in interviews than in surveys, which is a good reminder that some issues only show up when you watch someone actually use the site.</p>
+            </div>
+
+            <div class="chart">
+                <img src="images/charts/rating-by-age.png" alt="Bar chart titled 'Mean rating by age bracket.' 18 to 24: mean 4.00, n=14. 25 to 34: mean 2.80, n=5. 45 to 54: mean 4.33, n=3. 55 to 64: mean 3.33, n=3. Bars below the overall mean of 3.71 are colored red.">
+                <p class="caption"><strong>Viz 2.</strong> Mean rating by age bracket. The 25-34 group rated the site noticeably lower (2.80) than the 18-24 group (4.00). The lowest-rated bracket also produced the most demanding open-ended feedback, which lined up directly with our revisions.</p>
+            </div>
+
+            <div class="chart">
+                <img src="images/charts/findability-tasks.png" alt="Two bar charts side by side titled 'Where users clicked for each task.' Left: Q5 'Find who made the website': Team 19 responses (68 percent), Innovator 4 (14 percent), Process 1 (4 percent), Other 4 (14 percent). Right: Q6 'Learn more about the innovator': Innovator 23 responses (82 percent), Team 2 (7 percent), Process 0 (0 percent), Other 3 (11 percent).">
+                <p class="caption"><strong>Viz 3.</strong> Findability for two specific tasks. The Innovator page passed the click test cleanly (82% correct), but the Team page only got 68%, meaning roughly a third of respondents weren't sure where to find information about us, even though "Home: Team" was the literal name of the page they were looking at.</p>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             4. WHAT WE CHANGED
+             ============================================================ -->
+        <section id="revisions">
+            <div class="section-head">
+                <span class="eyebrow">04 &middot; What We Changed</span>
+                <h2>Three revisions, each tied to specific feedback</h2>
+            </div>
+            <p>Every revision below is paired with the specific feedback that drove it. We tried not to make changes based on vibes alone.</p>
+
+            <article class="revision">
+                <h3><span class="num">01</span> Reordered navigation and made the Innovator page the landing page</h3>
+                <div class="change-block">
+                    <strong>What we changed:</strong> The site now opens on the Innovator page, with the nav order Innovator → Team → Process. Joy's photo appears in the hero of the homepage rather than three pictures of us.
+                </div>
+                <p class="why-label">Why this change. The specific feedback that drove it.</p>
+                <blockquote>
+                    Coming to the website, I'm not sure what this project is. Is it an effort to promote minority innovators in general, or just the Joy lady specifically?
+                    <cite>Survey respondent (open-ended Q9)</cite>
+                </blockquote>
+                <blockquote>
+                    Are we talking about you guys, or are we talking about Joy? If it's the homepage of your website, I feel like it should be more about Joy than meeting the team.
+                    <cite>Amelia Stuckey (Interview 2)</cite>
+                </blockquote>
+                <blockquote>
+                    The menu order should be changed because the website is about the innovator and not the team. It should be: Innovator, Team, then Process. Put a picture of her by her name. Make it a button to link it to her page.
+                    <cite>Eduarda David (Interview 3)</cite>
+                </blockquote>
+            </article>
+
+            <article class="revision">
+                <h3><span class="num">02</span> Embedded the innovator content directly instead of linking out to an essay</h3>
+                <div class="change-block">
+                    <strong>What we changed:</strong> All the substantive content about Joy (biography, under-representation, contribution, and future promise) now lives on the Innovator page itself, broken into clear sections with citations. The first version of the site only showed truncated previews and pushed users out to a separate essay file.
+                </div>
+                <p class="why-label">Why this change. The specific feedback that drove it.</p>
+                <p>Multiple survey respondents asked for "more depth," "specific examples of her research findings," and "complete sentences instead of ellipses." Two of three interviewees said they wouldn't have clicked the "Essay about Joy Buolamwini" button if they were just browsing. They wanted the content visible inline. Content depth was the second most-mentioned theme overall (7 mentions across both methods).</p>
+            </article>
+
+            <article class="revision">
+                <h3><span class="num">03</span> Built out the Process page (this page) and rebuilt the visual design from scratch</h3>
+                <div class="change-block">
+                    <strong>What we changed:</strong> This page now exists with real content. The site overall was rebuilt from scratch with new typography, layout, and a new color system, to address the "bare bones" feedback. Mobile layout was also rebuilt to work properly on a phone.
+                </div>
+                <p class="why-label">Why this change. The specific feedback that drove it.</p>
+                <p>Visual polish was the single most-cited theme (9 mentions). Mobile optimization tied for second (7 mentions). The Process page being placeholder was also flagged 6 times across both methods.</p>
+            </article>
+        </section>
+
+        <!-- ============================================================
+             5. PRESENTATION
+             ============================================================ -->
+        <section id="presentation">
+            <div class="section-head">
+                <span class="eyebrow">05 &middot; Presentation</span>
+                <h2>The deck we presented</h2>
+            </div>
+            <p>The 12-slide presentation we used to walk through the project: why we picked Joy, screenshots of the original site, and the breakdown of her biography, under-representation, contribution, and future promise.</p>
+
+            <div class="button-row">
+                <a class="button" href="slides/presentation.pdf" download>Download PDF</a>
+                <a class="button secondary" href="slides/presentation.pdf" target="_blank" rel="noopener">Open in new tab</a>
+            </div>
+
+            <h3>Embedded view</h3>
+            <object class="pdf-embed" data="slides/presentation.pdf#view=FitH" type="application/pdf" aria-label="Embedded presentation PDF">
+                <p>Your browser can't display the embedded PDF. <a href="slides/presentation.pdf">Download it here</a> instead.</p>
+            </object>
+
+            <h3>Slide-by-slide</h3>
+            <p>Click any thumbnail to view the slide full-size.</p>
+            <div class="slide-grid">
+                <button class="slide-thumb" data-slide="1" type="button"><img src="slides/slide-01.jpg" alt="Slide 1: Title slide. Joy Buolamwini, Underrepresented Innovators, by Bruno David, Ethan Pairitz, Nathanael Heathman."><span class="num">01 / 12</span></button>
+                <button class="slide-thumb" data-slide="2" type="button"><img src="slides/slide-02.jpg" alt="Slide 2: Why we chose Joy Buolamwini."><span class="num">02 / 12</span></button>
+                <button class="slide-thumb" data-slide="3" type="button"><img src="slides/slide-03.jpg" alt="Slide 3: Website section divider."><span class="num">03 / 12</span></button>
+                <button class="slide-thumb" data-slide="4" type="button"><img src="slides/slide-04.jpg" alt="Slide 4: Screenshot of the original Home/Team page."><span class="num">04 / 12</span></button>
+                <button class="slide-thumb" data-slide="5" type="button"><img src="slides/slide-05.jpg" alt="Slide 5: Screenshot of the original Innovator page."><span class="num">05 / 12</span></button>
+                <button class="slide-thumb" data-slide="6" type="button"><img src="slides/slide-06.jpg" alt="Slide 6: Screenshot of the original Process page."><span class="num">06 / 12</span></button>
+                <button class="slide-thumb" data-slide="7" type="button"><img src="slides/slide-07.jpg" alt="Slide 7: Breakdown of biography, under-representation, contribution, and future promise."><span class="num">07 / 12</span></button>
+                <button class="slide-thumb" data-slide="8" type="button"><img src="slides/slide-08.jpg" alt="Slide 8: Brief biography of Joy Buolamwini."><span class="num">08 / 12</span></button>
+                <button class="slide-thumb" data-slide="9" type="button"><img src="slides/slide-09.jpg" alt="Slide 9: Under-representation, with statistic on women of color in tech."><span class="num">09 / 12</span></button>
+                <button class="slide-thumb" data-slide="10" type="button"><img src="slides/slide-10.jpg" alt="Slide 10: Contribution. Pilot Parliaments Benchmark and 34.7 percent error rate finding."><span class="num">10 / 12</span></button>
+                <button class="slide-thumb" data-slide="11" type="button"><img src="slides/slide-11.jpg" alt="Slide 11: Future promise. AI cameras, security, law enforcement."><span class="num">11 / 12</span></button>
+                <button class="slide-thumb" data-slide="12" type="button"><img src="slides/slide-12.jpg" alt="Slide 12: Questions."><span class="num">12 / 12</span></button>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             6. HOW WE WORKED TOGETHER
+             ============================================================ -->
+        <section id="how-we-worked">
+            <div class="section-head">
+                <span class="eyebrow">06 &middot; Reflection</span>
+                <h2>How we worked together</h2>
+            </div>
+
+            <p>The short version is that we split the assignments by tasks based on what each of us could do best, and we made decisions, brainstormed, and revised together. Nobody was assigned to handle everything end-to-end. Whoever was strongest at a given piece would take the first pass, and then the rest of the team would respond to it.</p>
+
+            <h3>What worked</h3>
+            <p>The biggest thing that worked was treating direction as a group decision and execution as an individual one. Choosing Joy as our innovator, deciding what the site should emphasize, and figuring out how to respond to the feedback we got were all conversations the three of us had together. But once a direction was set, one person would actually go do the work (write the section, build the page, draft the slides) rather than trying to write together in real time.</p>
+            <p>That made it easier to ship. It also meant the person doing each task could move at their own pace without waiting on the others, which mattered toward the end when deadlines got tight.</p>
+
+            <h3>What hindered</h3>
+            <p>The clearest thing that hindered us was the feedback collection. We meant to send out one survey, but two of us accidentally sent the form link separately at different times. The data ended up split across two Google Form responses files. The data was still valid, but it cost us extra time during analysis to verify we hadn't double-counted anyone, and it briefly made us think we had run "two rounds" when really we had run one survey twice.</p>
+            <p>The other hindrance was less specific: when work was split by task, it was easy for one person to be deep in their part without the rest of the team having full visibility into the state of it. We caught issues eventually, but a more regular check-in cadence would have caught them sooner.</p>
+
+            <h3>Tips for future groups</h3>
+            <p>If we were doing this over, the structure we'd put in place is this: agree on direction together, split execution by who's best at what, and keep one shared document or chat that gets updated whenever anyone finishes a piece, so the rest of the team always knows what state the project is in. Designate one person as the owner of any external instrument like a survey link before you send it. And be honest in the reflection part. The assignment isn't asking you to pretend it went perfectly, it's asking you to surface what other groups should learn from your actual experience.</p>
+
+        </section>
+
+    </div><!-- /.content -->
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">
+        <div>
+            <p><strong>Joy Buolamwini: Underrepresented Innovators</strong></p>
+            <p>INFO-I 101 &middot; Indiana University Luddy School</p>
+        </div>
+        <div class="integrity">
+            <p>I certify that the content included in this portfolio/website is my own original work (or is cited accurately) and accurate to my knowledge. Work included which was conducted as part of a team or other group is indicated and attributed as such, and the other team members are named with a true description of my role in the project. Bruno David, Ethan Pairitz, Nathanael Heathman</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Lightbox for slide thumbnails -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Slide viewer">
+    <button class="nav-btn prev" id="lb-prev" type="button" aria-label="Previous slide">‹</button>
+    <img id="lb-img" src="" alt="">
+    <button class="nav-btn next" id="lb-next" type="button" aria-label="Next slide">›</button>
+    <button id="lb-close" type="button" aria-label="Close">×</button>
+</div>
+
+<script>
+(function() {
+    const TOTAL = 12;
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lb-img');
+    const lbClose = document.getElementById('lb-close');
+    const lbPrev = document.getElementById('lb-prev');
+    const lbNext = document.getElementById('lb-next');
+    let current = 1;
+
+    function pad(n) { return n < 10 ? '0' + n : '' + n; }
+
+    function open(n) {
+        current = n;
+        lbImg.src = 'slides/slide-' + pad(n) + '.jpg';
+        lbImg.alt = 'Slide ' + n + ' of ' + TOTAL;
+        lb.classList.add('open');
+        document.body.style.overflow = 'hidden';
+    }
+    function close() {
+        lb.classList.remove('open');
+        document.body.style.overflow = '';
+    }
+    function step(delta) {
+        let n = current + delta;
+        if (n < 1) n = TOTAL;
+        if (n > TOTAL) n = 1;
+        open(n);
+    }
+
+    document.querySelectorAll('.slide-thumb').forEach(btn => {
+        btn.addEventListener('click', () => open(parseInt(btn.dataset.slide, 10)));
+    });
+    lbClose.addEventListener('click', close);
+    lbPrev.addEventListener('click', () => step(-1));
+    lbNext.addEventListener('click', () => step(1));
+    lb.addEventListener('click', e => { if (e.target === lb) close(); });
+    document.addEventListener('keydown', e => {
+        if (!lb.classList.contains('open')) return;
+        if (e.key === 'Escape') close();
+        if (e.key === 'ArrowLeft') step(-1);
+        if (e.key === 'ArrowRight') step(1);
+    });
+})();
+</script>
+
+</body>
+</html>
